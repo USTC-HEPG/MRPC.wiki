@@ -59,7 +59,7 @@ Humidity %RH | 40-50
 
 __Result__
 
-Peformance | Noise rage (Hz/cm2) | Efficiency (%) | Time Resolution (pA) | Dark Current
+Peformance | Noise rate | Efficiency | Time Resolution | Dark Current
 -|-|-|-|-
 Unit | Hz/cm2 | % | ps | nA
 |- | 0.63 | 96.04 | 91 | 37
